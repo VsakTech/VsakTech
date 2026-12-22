@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Vsak Tech (@vsaktech) — iOS & web developer.">
+  <meta name="theme-color" content="#000000">
+  <title>vsaktech</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' fill='%23000000'/%3E%3Ctext x='32' y='43' text-anchor='middle' font-family='Arial' font-weight='700' font-size='24' fill='%23a3e635'%3Evt%3C/text%3E%3C/svg%3E">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="nav">
+    <span>vsaktech / README.md</span>
+    <div class="nav-actions">
+      <button type="button" id="themeBtn">light</button>
+      <button type="button" id="printBtn">print</button>
+    </div>
+  </header>
+
+  <main id="top">
+    <h1>hi im vsaktech</h1>
+
+    <hr>
+    <section>
+      <h2>👋 Profile:</h2>
+      <p>iOS &amp; web developer. Making Swift / SwiftUI apps, web tools, and small utilities.</p>
+    </section>
+
+    <hr>
+    <section>
+      <h2>🔗 Socials:</h2>
+      <div class="badges">
+        <a class="badge" href="https://github.com/VsakTech" target="_blank" rel="noopener"><span>github</span><b>@vsaktech</b></a>
+        <a class="badge" href="https://github.com/VsakTech/vbtzxh/issues/new" target="_blank" rel="noopener"><span>contact</span><b>open an issue</b></a>
+        <button class="badge" type="button" id="copyBtn"><span>link</span><b>copy profile</b></button>
+      </div>
+    </section>
+
+    <hr>
+    <section>
+      <h2>🛠️ Tech Stack:</h2>
+      <div class="badges">
+        <span class="badge"><span>swift</span><b>swift</b></span>
+        <span class="badge"><span>html5</span><b>html</b></span>
+        <span class="badge"><span>javascript</span><b>js</b></span>
+        <span class="badge"><span>python</span><b>pyodide</b></span>
+        <span class="badge"><span>actions</span><b>ci</b></span>
+      </div>
+    </section>
+
+    <hr>
+    <section>
+      <h2>📦 What I'm making:</h2>
+      <details class="item">
+        <summary><b>KyakContainer</b> — LiveContainer fork: run IPAs, code slots, themes. <a href="https://github.com/VsakTech/my-livecontainer" target="_blank" rel="noopener">repo ↗</a></summary>
+        <p>Swift · AGPL-3.0 · AltStore sources, HTML/JS/Python runner slots, accent colours, rain/snow effects, English/French.</p>
+      </details>
+      <details class="item">
+        <summary><b>Lucky Streak</b> — nine HTML/JS games in a SwiftUI shell. <a href="https://github.com/VsakTech/game" target="_blank" rel="noopener">repo ↗</a></summary>
+        <p>Plinko, Chicken Road, Mines, Dice, Limbo, Coin Flip, Roulette, Slots, Hi-Lo. Wallet &amp; VIP, IPA built in Actions.</p>
+      </details>
+      <details class="item">
+        <summary><b>Fiji Studio</b> — mobile design app with Nober Tech. <a href="https://github.com/VsakTech/Fiji-Studio" target="_blank" rel="noopener">repo ↗</a></summary>
+        <p>Project browser, template picker, custom thumbnails, screen reordering. <a href="https://fijistudio.base44.app" target="_blank" rel="noopener">site ↗</a></p>
+      </details>
+      <details class="item">
+        <summary><b>TWRP for iPhone</b> — fake recovery in one offline HTML file. <a href="https://github.com/VsakTech/TWRP-ios" target="_blank" rel="noopener">repo ↗</a></summary>
+        <p>Verbose boot, zip browser, swipe slider, fake terminal, passcodes, themes. Nothing on the device is touched. <a href="https://vsaktech.github.io/TWRP-ios/" target="_blank" rel="noopener">demo ↗</a></p>
+      </details>
+    </section>
+
+    <hr>
+    <section>
+      <h2>💻 Terminal:</h2>
+      <div class="terminal">
+        <div class="term-output" id="termOutput" aria-live="polite"></div>
+        <form class="term-input-row" id="termForm" autocomplete="off">
+          <span class="term-prompt">❯</span>
+          <input id="termInput" type="text" spellcheck="false" aria-label="Terminal command" placeholder="help">
+        </form>
+      </div>
+      <div class="term-quick">
+        <button type="button" data-cmd="help">help</button>
+        <button type="button" data-cmd="projects">projects</button>
+        <button type="button" data-cmd="skills">skills</button>
+        <button type="button" data-cmd="clear">clear</button>
+      </div>
+    </section>
+
+    <hr>
+    <footer>black · white · lime · @vsaktech</footer>
+  </main>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  <script src="app.js"></script>
+</body>
+</html>
