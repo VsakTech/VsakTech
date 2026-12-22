@@ -1,34 +1,23 @@
-# vbtzxh — interactive profile & resume
+# VsakTech / VsakTech
 
-This repo is **Vsak Tech's GitHub profile README** plus a standalone interactive resume site.
+Profile README + simple interactive resume for Vsak Tech (@vsaktech).
 
-## What's here
+## Files
 
-| Path | Purpose |
-| --- | --- |
-| \`README.md\` | GitHub profile card — animated SVG banners, click-to-expand panels, project links |
-| \`assets/*.svg\` | Self-contained animated SVGs (CSS keyframes + SMIL). GitHub allows animation inside SVGs shown via img tags, even though it strips style / script from Markdown |
-| \`index.html\`, \`styles.css\`, \`app.js\` | Full interactive resume web app (GitHub Pages ready) |
-| \`.nojekyll\` | Tells GitHub Pages to serve files as-is |
+- README.md — GitHub profile README (plain sections, thin rules, compact badges)
+- index.html, styles.css, app.js — matching minimal resume page (black / white / lime)
+- .nojekyll — GitHub Pages marker
 
-## Activate the live site
+## Enable the live page
 
-1. Open **Settings → Pages** on this repository.
-2. Under **Build and deployment**, set **Source: Deploy from a branch**.
-3. Choose **main** and **/ (root)**, then **Save**.
-4. Your site will appear at \`https://vsaktech.github.io/VsakTech/\` — already linked from the profile README.
+Settings → Pages → Build and deployment → Source: Deploy from a branch → main / (root) → Save.
 
-## Customize
+Then the link in the README goes live at https://vsaktech.github.io/VsakTech/.
 
-- Edit the copy in \`README.md\` and \`index.html\` (name, bio, links, contact).
-- Adjust project data in \`app.js\` → \`PROJECTS\` array; the terminal and project cards share it.
-- Change the accent palette in \`styles.css\` → \`:root\` variables.
+## Shortcuts
 
-## Keyboard shortcuts (interactive site)
-
-- \`/\` — focus terminal
-- \`T\` — toggle light/dark theme
-- \`Esc\` — close modal / terminal blur
-- Konami code (↑ ↑ ↓ ↓ ← → ← → B A) — surprise
+- / focus terminal
+- T toggle light / dark
+- Up / Down terminal history, Tab autocomplete
 
 MIT © Vsak Tech
