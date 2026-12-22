@@ -11,7 +11,7 @@ iOS &amp; web developer. Making Swift / SwiftUI apps, web tools, and small utili
 ## 🔗 Socials:
 
 [![github](https://img.shields.io/badge/github-@vsaktech-000000?style=flat&labelColor=000000&logo=github&logoColor=a3e635)](https://github.com/VsakTech)
-[![issue](https://img.shields.io/badge/contact-open_an_issue-000000?style=flat&labelColor=000000&logo=github&logoColor=a3e635)](https://github.com/VsakTech/vbtzxh/issues/new)
+[![issue](https://img.shields.io/badge/contact-open_an_issue-000000?style=flat&labelColor=000000&logo=github&logoColor=a3e635)](https://github.com/VsakTech/VsakTech/issues/new)
 
 ---
 
